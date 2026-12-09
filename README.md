@@ -3,10 +3,10 @@ README Updating  （README 文档正在更新中，但是Code应该是可以通�
 
 follow envCreate.sh to get environment
 
+Pip submodules ....
+
 Deva ， 4DGS Training follows SA4D : https://github.com/Marine318/sa4d
 
-Dataset follows SADG(TRASE) : https://github.com/yunjinli/TRASE ,
-
-Pip submodules ....
+Dataset follows SADG(TRASE) : https://github.com/yunjinli/TRASE 
 
 Then use :  demo_hypernerf_tibr4d.ipynb  and   demo_dynerf_tibr4d.ipynb    to get segmentation results
