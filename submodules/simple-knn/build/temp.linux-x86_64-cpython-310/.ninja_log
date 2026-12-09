@@ -1,0 +1,6 @@
+# ninja log v5
+0	11062	1786082775713532457	/home/jiazhou-chen/CodeSet/wuakhd/TIBR4D/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/simple_knn.o	b9d8e289d89c0125
+0	13851	1786082778504551925	/home/jiazhou-chen/CodeSet/wuakhd/TIBR4D/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/ext.o	fa9c907f14cbd0a7
+1	40168	1786082804801720671	/home/jiazhou-chen/CodeSet/wuakhd/TIBR4D/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/spatial.o	e0dcc08befa6d41e
+46	13795	1793778465196227592	/home/jiazhou-chen/CodeSet/wuakhd/TIBR4D/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/simple_knn.o	b9d8e289d89c0125
+46	47712	1793778499098450987	/home/jiazhou-chen/CodeSet/wuakhd/TIBR4D/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/spatial.o	e0dcc08befa6d41e

@@ -1,0 +1,12 @@
+mmcv 
+torchaudio 
+matplotlib
+argparse
+lpips
+plyfile
+pytorch_msssim
+open3d
+imageio[ffmpeg]
+ipykernel
+torch-cluster
+mmengine
